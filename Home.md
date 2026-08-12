@@ -1,15 +1,19 @@
-# ragleap-rag Wiki
+# RagLeap Packages Wiki
 
-**A fast, honest, self-hosted RAG engine.** No black box, no 2GB dependency
-bloat, real tests, honestly documented limitations.
+**Fast, honest, self-hosted RAG and knowledge-graph libraries.** No black box,
+no 2GB dependency bloat, real tests, honestly documented limitations.
 
 ```bash
 pip install ragleap-rag
+pip install ragleap-graph
 ```
 
-- PyPI: [pypi.org/project/ragleap-rag](https://pypi.org/project/ragleap-rag/)
-- Source: [packages/ragleap-rag](https://github.com/antonyrag/ragleap-core/tree/main/packages/ragleap-rag)
-- Current version: **0.11.2**
+| Package | PyPI | Source | Current version |
+|---|---|---|---|
+| `ragleap-rag` | [pypi.org/project/ragleap-rag](https://pypi.org/project/ragleap-rag/) | [packages/ragleap-rag](https://github.com/antonyrag/ragleap-core/tree/main/packages/ragleap-rag) | **0.12.2** |
+| `ragleap-graph` | [pypi.org/project/ragleap-graph](https://pypi.org/project/ragleap-graph/) | [packages/ragleap-graph](https://github.com/antonyrag/ragleap-core/tree/main/packages/ragleap-graph) | **0.5.4** |
+
+Full API reference for both: [packages.ragleap.com](https://packages.ragleap.com)
 
 ## Wiki pages
 
