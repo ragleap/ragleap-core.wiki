@@ -11,7 +11,7 @@ pip install ragleap-graph
 | Package | PyPI | Source | Current version |
 |---|---|---|---|
 | `ragleap-rag` | [pypi.org/project/ragleap-rag](https://pypi.org/project/ragleap-rag/) | [packages/ragleap-rag](https://github.com/antonyrag/ragleap-core/tree/main/packages/ragleap-rag) | **0.12.2** |
-| `ragleap-graph` | [pypi.org/project/ragleap-graph](https://pypi.org/project/ragleap-graph/) | [packages/ragleap-graph](https://github.com/antonyrag/ragleap-core/tree/main/packages/ragleap-graph) | **0.6.1** |
+| `ragleap-graph` | [pypi.org/project/ragleap-graph](https://pypi.org/project/ragleap-graph/) | [packages/ragleap-graph](https://github.com/antonyrag/ragleap-core/tree/main/packages/ragleap-graph) | **0.6.2** |
 
 Full API reference for both: [packages.ragleap.com](https://packages.ragleap.com)
 

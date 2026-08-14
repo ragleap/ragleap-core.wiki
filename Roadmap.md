@@ -25,7 +25,7 @@ source, just not run against a live service yet.
 | Order | Package | Purpose | Status |
 |---|---|---|---|
 | 1 | `ragleap-rag` | RAG engine core | ✅ v0.12.2, hardening phase above |
-| 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | ✅ v0.6.1 — LLM entity/relation extraction, hybrid vector+graph retrieval, per-document idempotency, full CHANGELOG at [packages/ragleap-graph/CHANGELOG.md](https://github.com/antonyrag/ragleap-core/blob/main/packages/ragleap-graph/CHANGELOG.md) |
+| 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | ✅ v0.6.2 — LLM entity/relation extraction, hybrid vector+graph retrieval, per-document idempotency, full CHANGELOG at [packages/ragleap-graph/CHANGELOG.md](https://github.com/antonyrag/ragleap-core/blob/main/packages/ragleap-graph/CHANGELOG.md) |
 | 3 | `ragleap-integrations` | MCP + WhatsApp/Telegram/Discord/Voice | Not started |
 | 4 | `ragleap-agents` + `ragleap-flows` | Role-based crews, low-code orchestration | Not started |
 | 5 | `ragleap-observability` | Tracing + LLM eval framework | Not started, business decision pending |
