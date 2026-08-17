@@ -1,54 +1,81 @@
-# Roadmap
+# RagLeap Roadmap
 
-Full detail lives in
-[`ROADMAP.md`](https://github.com/antonyrag/ragleap-core/blob/main/ROADMAP.md)
-at the repo root. This page summarizes current status.
+This page summarizes the current status of the RagLeap ecosystem across
+its three layers: the commercial platform, the standalone open-source
+app, and the focused pip-installable packages. All version numbers here
+are live-verified against real PyPI releases and real code - not
+projected or aspirational. If anything here looks out of date, check
+[Home.md](Home.md) and the package's own CHANGELOG.md, which are the
+real sources of truth.
 
-## `ragleap-rag` — Phase 6 (hardening toward a confident v1.0)
+## Layer 3 — pip-installable packages (current focus)
 
-| # | Item | Status |
-|---|---|---|
-| 1 | `SECURITY.md` | ✅ Done |
-| 2 | Dependency SBOM (auto-regenerated in CI) | ✅ Done |
-| 3 | CodeQL + Dependabot | ✅ Done — already caught a real CVE in a dependency |
-| 4 | Real, measured benchmarks | ✅ Done — see [Benchmarks](Benchmarks) |
-| 5 | Migration guide | ✅ Done — see [Migration Guide](Migration-Guide) |
-| 6 | Live-verify Pinecone/Weaviate/Qdrant/Milvus | 🔒 Blocked — no real accounts available yet |
-| 7 | Live-verify Mistral/Together/Cohere/Voyage embeddings | 🔒 Blocked — no real accounts available yet |
-
-Items #6 and #7 are blocked purely on account access, not remaining
-engineering work — the code is written and tested against each SDK's real
-source, just not run against a live service yet.
-
-## Ecosystem plan (monorepo-level)
-
-| Order | Package | Purpose | Status |
+| # | Package | Purpose | Status |
 |---|---|---|---|
-| 1 | `ragleap-rag` | RAG engine core | ✅ v0.12.2, hardening phase above |
-| 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | ✅ v0.6.5 — LLM entity/relation extraction, hybrid vector+graph retrieval, per-document idempotency, per-document lineage lookup (find_lineage), per-user data isolation (user_id=), full CHANGELOG at [packages/ragleap-graph/CHANGELOG.md](https://github.com/antonyrag/ragleap-core/blob/main/packages/ragleap-graph/CHANGELOG.md) |
-| 3 | `ragleap-integrations` | MCP + WhatsApp/Telegram/Discord/Voice | Not started |
-| 4 | `ragleap-agents` + `ragleap-flows` | Role-based crews, low-code orchestration | Not started |
-| 5 | `ragleap-observability` | Tracing + LLM eval framework | Not started, business decision pending |
-| 6 | `ragleap-ops` | Docker/K8s/Helm/CI-CD templates | Ongoing, grows alongside everything |
-| 7 | `ragleap` (meta-package) | `pip install ragleap` = everything bundled | Not started |
+| 1 | `ragleap-rag` | Core retrieval: ingestion, hybrid vector search, provider-agnostic generation, guardrails | Complete v0.12.2 - 244 tests, live-verified. Known honest limitations: token_count is word-count not real tokenization; Milvus similarity_score normalization inconsistent with the other 5 backends. |
+| 2 | `ragleap-graph` | Neo4j knowledge-graph-augmented retrieval | Complete v0.6.5 - 87 tests (86 passed, 1 skipped without GEMINI_API_KEY). LLM entity/relation extraction, hybrid vector+graph retrieval, per-document idempotency, lineage lookup (find_lineage), per-user data isolation (user_id=). Two genuinely open limitations: no ontology cross-validation between relation types and entity types; relation extraction runs once per chunk, not cross-document. |
+| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond what ships in ragleap-rag core | NEXT - basic pluggability already lives inside ragleap-rag (6 backends); this package is for anything beyond that baseline. |
+| 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | NEXT |
+| 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on the existing WhatsApp/Telegram/Discord/Voice channel code in Layer 2 | NEXT |
+| 6 | `ragleap-agents` | Role-based crews, tool-calling, human-in-the-loop approval gates | AFTER |
+| 7 | `ragleap-flows` | Low-code orchestration + HITL checkpoints, bootstrapped from the existing n8n integration | AFTER |
+| 8 | `ragleap-observability` | Tracing, hallucination detection, and a full LLM-as-judge evaluation framework (Ragas/DeepEval-caliber) | DECISION NEEDED - this is new engineering, not extraction; nothing like the eval-framework half exists internally today. |
+| 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | ONGOING - grows alongside every phase above, not a single release. |
+| 10 | `ragleap-studio` | Visual low-code builder UI | LATER |
+| 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | LATER - an untracked packages/ragleap-memory/ directory already exists from concurrent automation; not yet a scoped, owned package. |
+| 12 | `ragleap-intelligence` | Early-stage vision, not yet scoped - see note below | VISION / EARLY DISCUSSION ONLY |
 
-## Considered and rejected
+**A note on `ragleap-intelligence`:** this entry exists to hold a place
+for the "AI Employee Twin" concept discussed in project chat - one
+persistent AI assistant per employee, capable of autonomous action
+(with optional human-in-the-loop), cross-device presence, and role
+continuity across employee turnover. This is a genuinely large, mostly
+unscoped vision at this stage, not a committed roadmap item with a
+version target. Open questions before this becomes real scoped work:
+device/data-access boundaries (office-only vs personal devices),
+telephony impersonation of an employee, consent and labor-law
+implications of persistent per-employee monitoring/assistance, and
+local-vs-cloud model requirements for data sensitivity.
 
-More than once, an externally-generated planning document proposed
-expanding into a 14-library "AGI ecosystem" with 3 libraries framed as
-"world-first monopoly" products, plus specific benchmark numbers to
-publish directly.
+## Immediate next steps for `ragleap-graph`
 
-This was reviewed twice and rejected both times:
+In priority order:
 
-1. **The proposed benchmark numbers were fabricated** — no such
-   measurements were ever run. Publishing them would have directly
-   contradicted this project's core standard.
-2. **The "3 monopoly libraries" already exist in `ragleap-rag`, just
-   renamed** — fallback chaining (`fallbacks=`, v0.6.4) and guaranteed
-   structured output (`response_format=`, v0.8.0) aren't new, unclaimed
-   categories.
-3. **It was scope creep away from what's actually working.**
+1. **Audit logging** (Postgres-backed, database_url=, writes+reads).
+2. **Ontology cross-validation** - blocked on a design decision.
+3. **Eval framework** (graph-RAG vs vector-RAG) - new engineering.
+4. **Cross-chunk relation extraction** - architecturally larger, lowest priority.
 
-Full reasoning: see the "Considered and Rejected" section in
-[ROADMAP.md](https://github.com/antonyrag/ragleap-core/blob/main/ROADMAP.md).
+Plus non-code items: Gemini key rotation (still open), the Layer 2/3
+voice-package relationship decision, and /simple/ endpoint data
+verification. See the repo's open issues for the full tracked list.
+
+## Contributing
+
+RagLeap's open-source layers (the ragleap-core monorepo: the standalone
+app in core/ and channels/, and the pip-installable packages in
+packages/) are open to external contributors. If you'd like to help:
+
+- Check open issues on GitHub for scoped, ready-to-pick-up work - each
+  one states what's needed and why, following the same
+  live-verification standard the rest of the project holds itself to.
+- New packages (ragleap-tools, ragleap-vectorstores,
+  ragleap-integrations, and beyond) are genuinely open for design
+  proposals, not just implementation - open an issue with a proposed
+  API surface before a large PR, so design discussion happens before
+  code review.
+- The project's non-negotiable standard: every claim in code, docs, and
+  release notes is either live-verified against real infrastructure, or
+  explicitly labeled unverified. PRs that claim "tested" without a
+  real, reproducible test are held to the same bar as everyone else's
+  work here.
+- See Home.md for the full package/version table and links to each
+  package's own CHANGELOG.
+
+## Layer 1 — commercial platform
+
+Multi-tenant SaaS, AI Employees, billing, managed hosting. Private repo
+(ragleap-backend), not part of this open-source roadmap. See
+docs.ragleap.com for platform documentation - that site is scoped to
+Layer 1 only and has no content about the pip-installable packages
+above.
