@@ -12,7 +12,7 @@ real sources of truth.
 
 | # | Package | Purpose | Status |
 |---|---|---|---|
-| 1 | `ragleap-rag` | Core retrieval: ingestion, hybrid vector search, provider-agnostic generation, guardrails | Complete v0.12.2 - 244 tests, live-verified. Known honest limitations: token_count is word-count not real tokenization; Milvus similarity_score normalization inconsistent with the other 5 backends. |
+| 1 | `ragleap-rag` | Core retrieval: ingestion, hybrid vector search, provider-agnostic generation, guardrails | Complete v0.12.3 - 245 tests, live-verified. Known honest limitation: token_count is word-count not real tokenization. (Milvus similarity_score normalization was fixed in v0.12.3 - previously inconsistent with the other 5 backends' [0,1] range; verified against Milvus's own docs before fixing.) |
 | 2 | `ragleap-graph` | Neo4j knowledge-graph-augmented retrieval | Complete v0.6.6 - 88 tests (87 passed, 1 skipped without GEMINI_API_KEY). LLM entity/relation extraction, hybrid vector+graph retrieval, per-document idempotency, lineage lookup (find_lineage), per-user data isolation (user_id=), Postgres-backed audit logging (audit=). Two genuinely open limitations: no ontology cross-validation between relation types and entity types; relation extraction runs once per chunk, not cross-document. |
 | 3 | `ragleap-vectorstores` | Pluggable vector backends beyond what ships in ragleap-rag core | NEXT - basic pluggability already lives inside ragleap-rag (6 backends); this package is for anything beyond that baseline. |
 | 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | NEXT |
