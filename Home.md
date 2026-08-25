@@ -16,7 +16,7 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 | Package | Purpose | PyPI version | Tests | Docs |
 |---|---|---|---|---|
 | [`ragleap-rag`](https://pypi.org/project/ragleap-rag/) | Core retrieval — 6 vector backends, guardrails, query rewriting, structured output, cost tracking | **v0.12.3** | 245 passing | [packages.ragleap.com](https://packages.ragleap.com) |
-| [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, lineage tracing, RBAC, audit logging | **v0.6.6** | 88 (87 passed, 1 skipped w/o `GEMINI_API_KEY`) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, lineage tracing, RBAC, audit logging, concurrent-write safety | **v0.6.7** | 89 (88 passed, 1 skipped w/o `GEMINI_API_KEY`) | [packages.ragleap.com](https://packages.ragleap.com) |
 
 ---
 
@@ -31,7 +31,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | # | Package | Purpose | Status |
 |---|---|---|---|
 | 1 | `ragleap-rag` | Core retrieval | **Live — v0.12.3** |
-| 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.6.6** |
+| 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.6.7** |
 | 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | Next |
 | 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | Next |
 | 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on existing channel code | Next |
@@ -77,6 +77,6 @@ reference and quickstarts.
 
 ---
 
-*Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.6.6 /
+*Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.6.7 /
 `ragleap-rag` v0.12.3. If anything here looks stale, the PyPI version
 pages and `packages.ragleap.com` are the live source of truth.*
