@@ -27,6 +27,7 @@ planned, not yet started · **After** = planned, depends on the "Next" tier
 landing first · **Ongoing** = grows continuously alongside every phase ·
 **Decision needed** / **Later** = intentionally not yet scoped · **Vision**
 = early discussion only, explicitly not a committed roadmap item.
+**Evolution** = post 1-12 vision — same AI Workforce OS extends to physical world (MQTT/ROS/PLC, sensors → actions).
 
 | # | Package | Purpose | Status |
 |---|---|---|---|
