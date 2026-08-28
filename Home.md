@@ -42,6 +42,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | 10 | `ragleap-studio` | Visual low-code builder UI | Later |
 | 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | Later — an untracked scaffold directory exists from concurrent automation, not yet a scoped package |
 | 12 | `ragleap-intelligence` | "AI Employee Twin" vision — persistent per-employee AI assistant | **Vision only** — not scoped, not committed |
+| 13 | `ragleap-physical` | **Evolution:** Embodied AI — MQTT/ROS/PLC bridge, sensors → actions | Evolution — After 1-12 |
 
 For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 
