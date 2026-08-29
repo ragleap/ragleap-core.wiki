@@ -17,6 +17,7 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 |---|---|---|---|---|
 | [`ragleap-rag`](https://pypi.org/project/ragleap-rag/) | Core retrieval — 6 vector backends, guardrails, query rewriting, structured output, cost tracking | **v0.12.4** | 252 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, lineage tracing, RBAC, audit logging, concurrent-write safety | **v0.6.7** | 89 (88 passed, 1 skipped w/o `GEMINI_API_KEY`) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — first backend: Chroma (embedded/local, no server required) | **v0.1.0** | 12 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 
 ---
 
@@ -33,7 +34,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 |---|---|---|---|
 | 1 | `ragleap-rag` | Core retrieval | **Live — v0.12.4** |
 | 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.6.7** |
-| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | Next |
+| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.1.0** |
 | 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | Next |
 | 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on existing channel code | Next |
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, HITL approval gates | After |
@@ -55,7 +56,7 @@ For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 |---|---|---|
 | 1. Commercial platform | Multi-tenant SaaS, AI Employees, billing, managed hosting | `ragleap.com`, private `ragleap-backend` repo |
 | 2. Standalone open-source app | Full "RagLeap Core" app — FastAPI web layer, WhatsApp/Telegram/Discord/Voice channels, Neo4j knowledge graph, `docker compose up` deployable | This repo — `core/`, `channels/`, `db/` |
-| 3. Focused pip-installable libraries | `ragleap-rag`, `ragleap-graph` (live today), 10 more planned | This repo — `packages/` |
+| 3. Focused pip-installable libraries | `ragleap-rag`, `ragleap-graph`, `ragleap-vectorstores` (live today), 9 more planned | This repo — `packages/` |
 
 `docs.ragleap.com` covers Layer 1 only. If you're here for the pip
 packages, you're in the right place — see `packages.ragleap.com` for API
@@ -80,5 +81,6 @@ reference and quickstarts.
 ---
 
 *Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.6.7 /
-`ragleap-rag` v0.12.4. If anything here looks stale, the PyPI version
-pages and `packages.ragleap.com` are the live source of truth.*
+`ragleap-rag` v0.12.4 / `ragleap-vectorstores` v0.1.0. If anything here
+looks stale, the PyPI version pages and `packages.ragleap.com` are the
+live source of truth.*
