@@ -16,8 +16,9 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 | Package | Purpose | PyPI version | Tests | Docs |
 |---|---|---|---|---|
 | [`ragleap-rag`](https://pypi.org/project/ragleap-rag/) | Core retrieval — 6 vector backends, guardrails, query rewriting, structured output, cost tracking | **v0.12.4** | 252 passing | [packages.ragleap.com](https://packages.ragleap.com) |
-| [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, lineage tracing, RBAC, audit logging, concurrent-write safety | **v0.6.7** | 89 (88 passed, 1 skipped w/o `GEMINI_API_KEY`) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, lineage tracing, RBAC, audit logging, concurrent-write safety | **v0.6.8** | 91 (79 passed without live credentials, 12 skipped) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — first backend: Chroma (embedded/local, no server required) | **v0.1.0** | 12 passing | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests, live-tested on a real cluster | **v0.1.0** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 
 ---
 
@@ -33,14 +34,14 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | # | Package | Purpose | Status |
 |---|---|---|---|
 | 1 | `ragleap-rag` | Core retrieval | **Live — v0.12.4** |
-| 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.6.7** |
+| 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.6.8** |
 | 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.1.0** |
 | 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | Next |
 | 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on existing channel code | Next |
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, HITL approval gates | After |
 | 7 | `ragleap-flows` | Low-code orchestration + HITL, bootstrapped from existing n8n integration | After |
 | 8 | `ragleap-observability` | Tracing, hallucination detection, LLM-as-judge eval framework | Decision needed — no internal precedent yet |
-| 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | Ongoing |
+| 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | **Live — v0.1.0** (K8s manifests; Helm chart still pending) |
 | 10 | `ragleap-studio` | Visual low-code builder UI | Later |
 | 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | Later — an untracked scaffold directory exists from concurrent automation, not yet a scoped package |
 | 12 | `ragleap-intelligence` | "AI Employee Twin" vision — persistent per-employee AI assistant | **Vision only** — not scoped, not committed |
@@ -80,7 +81,7 @@ reference and quickstarts.
 
 ---
 
-*Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.6.7 /
+*Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.6.8 /
 `ragleap-rag` v0.12.4 / `ragleap-vectorstores` v0.1.0. If anything here
 looks stale, the PyPI version pages and `packages.ragleap.com` are the
 live source of truth.*
