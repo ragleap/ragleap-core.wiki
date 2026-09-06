@@ -17,7 +17,7 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 |---|---|---|---|---|
 | [`ragleap-rag`](https://pypi.org/project/ragleap-rag/) | Core retrieval — 6 vector backends, guardrails, query rewriting, structured output, cost tracking | **v0.12.4** | 252 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, lineage tracing, audit logging, concurrent-write safety | **v0.6.9** | 92 (79 passed without live credentials, 13 skipped) | [packages.ragleap.com](https://packages.ragleap.com) |
-| [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma and LanceDB, both embedded/local, no server required | **v0.2.1** | 25 passing | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma, LanceDB (both embedded/local), and Redis (RediSearch/Redis Stack) | **v0.3.1** | 40 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests + Helm chart, live-tested on a real cluster | **v0.2.0** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 
 ---
@@ -35,7 +35,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 |---|---|---|---|
 | 1 | `ragleap-rag` | Core retrieval | **Live — v0.12.4** |
 | 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.6.9** |
-| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.2.1** |
+| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.3.1** |
 | 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | Next |
 | 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on existing channel code | Next |
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, HITL approval gates | After |
@@ -82,6 +82,6 @@ reference and quickstarts.
 ---
 
 *Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.6.9 /
-`ragleap-rag` v0.12.4 / `ragleap-vectorstores` v0.2.1. If anything here
+`ragleap-rag` v0.12.4 / `ragleap-vectorstores` v0.3.1. If anything here
 looks stale, the PyPI version pages and `packages.ragleap.com` are the
 live source of truth.*
