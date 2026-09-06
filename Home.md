@@ -18,7 +18,7 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 | [`ragleap-rag`](https://pypi.org/project/ragleap-rag/) | Core retrieval — 6 vector backends, guardrails, query rewriting, structured output, cost tracking | **v0.12.4** | 252 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, lineage tracing, audit logging, concurrent-write safety | **v0.6.9** | 92 (79 passed without live credentials, 13 skipped) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma, LanceDB (both embedded/local), and Redis (RediSearch/Redis Stack) | **v0.3.1** | 40 passing | [packages.ragleap.com](https://packages.ragleap.com) |
-| [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests + Helm chart, live-tested on a real cluster | **v0.2.0** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests + Helm chart with NetworkPolicies, Ingress+TLS, multi-env values, and Backup/DR, live-tested on a real cluster | **v0.3.0** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 
 ---
 
@@ -41,7 +41,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, HITL approval gates | After |
 | 7 | `ragleap-flows` | Low-code orchestration + HITL, bootstrapped from existing n8n integration | After |
 | 8 | `ragleap-observability` | Tracing, hallucination detection, LLM-as-judge eval framework | Decision needed — no internal precedent yet |
-| 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | **Live — v0.2.0** (K8s manifests + Helm chart, both live-tested) |
+| 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | **Live — v0.3.0** (K8s manifests, Helm chart, NetworkPolicies, Ingress+TLS, multi-env, Backup/DR — all live-tested) |
 | 10 | `ragleap-studio` | Visual low-code builder UI | Later |
 | 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | Later — an untracked scaffold directory exists from concurrent automation, not yet a scoped package |
 | 12 | `ragleap-intelligence` | "AI Employee Twin" vision — persistent per-employee AI assistant | **Vision only** — not scoped, not committed |
