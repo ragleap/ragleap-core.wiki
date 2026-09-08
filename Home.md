@@ -43,7 +43,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | 7 | `ragleap-flows` | Low-code orchestration + HITL, bootstrapped from existing n8n integration | After |
 | 8 | `ragleap-observability` | Tracing, hallucination detection, LLM-as-judge eval framework | Decision needed — no internal precedent yet |
 | 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | **Live — v0.3.0** (K8s manifests, Helm chart, NetworkPolicies, Ingress+TLS, multi-env, Backup/DR — all live-tested) |
-| -- | `ragleap-app-chart` | Generic, reusable Helm chart for arbitrary services -- not part of the numbered 1-13 sequence, see note below | **Live -- v0.1.0** |
+| -- | `ragleap-app-chart` | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, not part of the numbered 1-13 sequence above | **Live -- v0.1.0** |
 | 10 | `ragleap-studio` | Visual low-code builder UI | Later |
 | 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | Later — an untracked scaffold directory exists from concurrent automation, not yet a scoped package |
 | 12 | `ragleap-intelligence` | "AI Employee Twin" vision — persistent per-employee AI assistant | **Vision only** — not scoped, not committed |
