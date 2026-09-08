@@ -19,6 +19,7 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 | [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, lineage tracing, audit logging, concurrent-write safety | **v0.6.9** | 92 (79 passed without live credentials, 13 skipped) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma, LanceDB (both embedded/local), and Redis (RediSearch/Redis Stack) | **v0.3.3** | 41 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests + Helm chart with NetworkPolicies, Ingress+TLS, multi-env values, and Backup/DR, live-tested on a real cluster | **v0.3.0** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-app-chart`](https://pypi.org/project/ragleap-app-chart/) | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, deployable via a `services:` list and range loops | **v0.1.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 
 ---
 
@@ -46,6 +47,11 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | Later — an untracked scaffold directory exists from concurrent automation, not yet a scoped package |
 | 12 | `ragleap-intelligence` | "AI Employee Twin" vision — persistent per-employee AI assistant | **Vision only** — not scoped, not committed |
 | 13 | `ragleap-physical` | **Evolution:** Embodied AI — MQTT/ROS/PLC bridge, sensors → actions | Evolution — After 1-12 |
+
+**Also live, outside the numbered ecosystem sequence:** `ragleap-app-chart`
+(v0.1.0) -- a generic, reusable Helm chart for arbitrary services, not part
+of the RagLeap-specific 1-13 roadmap above. See `GENERIC-K8S-CHART-PROPOSAL.md`
+at the repo root for the design rationale and why it's tracked separately.
 
 For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 
