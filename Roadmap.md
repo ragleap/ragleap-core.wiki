@@ -20,6 +20,7 @@ real sources of truth.
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, human-in-the-loop approval gates | AFTER |
 | 7 | `ragleap-flows` | Low-code orchestration + HITL checkpoints, bootstrapped from the existing n8n integration | AFTER |
 | 8 | `ragleap-observability` | Tracing, hallucination detection, and a full LLM-as-judge evaluation framework (Ragas/DeepEval-caliber) | DECISION NEEDED - this is new engineering, not extraction; nothing like the eval-framework half exists internally today. |
+| ⚠️ | **Naming note** | The PyPI name `ragleap-observability` is already taken by a separate, shipped package -- infra monitoring (Prometheus/Grafana/Loki/AlertManager) for `ragleap-ops`, live at https://pypi.org/project/ragleap-observability/. This roadmap item (LLM tracing/eval framework) will need a different package name when built. | -- |
 | 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | ONGOING - grows alongside every phase above, not a single release. |
 | 10 | `ragleap-studio` | Visual low-code builder UI | LATER |
 | 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | LATER - an untracked packages/ragleap-memory/ directory already exists from concurrent automation; not yet a scoped, owned package. |

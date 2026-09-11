@@ -20,6 +20,7 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 | [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma, LanceDB (embedded/local), Redis (RediSearch/Redis Stack), and Upstash Vector (managed serverless) | **v0.4.0** | 41 passing (+14 live-only Upstash tests) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests + Helm chart with NetworkPolicies, Ingress+TLS, multi-env values, and Backup/DR, live-tested on a real cluster | **v0.3.0** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-app-chart`](https://pypi.org/project/ragleap-app-chart/) | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, deployable via a `services:` list and range loops | **v0.1.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-observability`](https://pypi.org/project/ragleap-observability/) | Prometheus + postgres_exporter for `ragleap-ops`, live-verified end-to-end against a real cluster (pg_up 1, real non-zero metrics). Grafana/Loki/AlertManager not yet built. | **v0.1.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 
 ---
 
@@ -42,6 +43,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, HITL approval gates | After |
 | 7 | `ragleap-flows` | Low-code orchestration + HITL, bootstrapped from existing n8n integration | After |
 | 8 | `ragleap-observability` | Tracing, hallucination detection, LLM-as-judge eval framework | Decision needed — no internal precedent yet |
+| ⚠️ | **Naming note** | The PyPI name `ragleap-observability` is already taken by a separate, shipped package (infra monitoring — Prometheus/Grafana/Loki/AlertManager for `ragleap-ops`, see the live-packages table above). This roadmap item (LLM tracing/eval framework) will need a different package name when built. | — |
 | 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | **Live — v0.3.0** (K8s manifests, Helm chart, NetworkPolicies, Ingress+TLS, multi-env, Backup/DR — all live-tested) |
 | -- | `ragleap-app-chart` | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, not part of the numbered 1-13 sequence above | **Live -- v0.1.0** |
 | 10 | `ragleap-studio` | Visual low-code builder UI | Later |
