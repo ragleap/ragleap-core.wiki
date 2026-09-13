@@ -40,12 +40,13 @@ local-vs-cloud model requirements for data sensitivity.
 
 ## Immediate next steps for `ragleap-graph`
 
-In priority order:
+Audit logging, ontology cross-validation, and cross-chunk relation
+extraction have all shipped (v0.6.6, v0.9.0, v0.8.0 respectively) - see
+the summary row above. Only real item remaining:
 
-1. **Audit logging** (Postgres-backed, database_url=, writes+reads).
-2. **Ontology cross-validation** - blocked on a design decision.
-3. **Eval framework** (graph-RAG vs vector-RAG) - new engineering.
-4. **Cross-chunk relation extraction** - architecturally larger, lowest priority.
+1. **Eval framework** (graph-RAG vs vector-RAG) - new engineering, needs
+   domain-expert-authored labeled test cases, not something to invent
+   generically.
 
 Plus non-code items: Gemini key rotation (still open), the Layer 2/3
 voice-package relationship decision, and /simple/ endpoint data
