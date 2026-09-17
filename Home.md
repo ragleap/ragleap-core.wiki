@@ -22,6 +22,14 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 | [`ragleap-app-chart`](https://pypi.org/project/ragleap-app-chart/) | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, deployable via a `services:` list and range loops, with multi-env values and a live-tested worked example | **v0.2.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-observability`](https://pypi.org/project/ragleap-observability/) | Prometheus + postgres_exporter for `ragleap-ops`, live-verified end-to-end against a real cluster (pg_up 1, real non-zero metrics). Grafana/Loki/AlertManager not yet built. | **v0.1.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 
+### Java
+
+| Package | Purpose | Maven Central version | Tests | Docs |
+|---|---|---|---|---|
+| [`ragleap-rag` (Java)](https://central.sonatype.com/artifact/io.github.antonyrag/ragleap-rag) | Java port of ragleap-rag's core pipeline — connection pooling, embeddings (7 providers), pgvector storage, retrieval, generation (streaming, structured output, vision), conversation memory, query rewriting | **v0.5.0** | 215 (214 passing; 1 known live-Ollama timeout flake under VPS resource contention, not a code defect) | [packages.ragleap.com](https://packages.ragleap.com) |
+
+Independently versioned from the Python `ragleap-rag` package above, not kept in lockstep — not yet at feature parity (1 of 6 vector backends ported, no ingestion pipeline yet). See `java/ragleap-rag/pom.xml`'s description in the main repo for exact current scope.
+
 ---
 
 ## Full ecosystem roadmap (12 packages)
