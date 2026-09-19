@@ -53,11 +53,12 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | 8 | `ragleap-observability` | Tracing, hallucination detection, LLM-as-judge eval framework | Decision needed — no internal precedent yet |
 | ⚠️ | **Naming note** | The PyPI name `ragleap-observability` is already taken by a separate, shipped package (infra monitoring — Prometheus/Grafana/Loki/AlertManager for `ragleap-ops`, see the live-packages table above). This roadmap item (LLM tracing/eval framework) will need a different package name when built. | — |
 | 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | **Live — v0.3.0** (K8s manifests, Helm chart, NetworkPolicies, Ingress+TLS, multi-env, Backup/DR — all live-tested) |
-| -- | `ragleap-app-chart` | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, not part of the numbered 1-13 sequence above | **Live -- v0.2.0** |
+| -- | `ragleap-app-chart` | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, not part of the numbered 1-14 sequence above | **Live -- v0.2.0** |
 | 10 | `ragleap-studio` | Visual low-code builder UI | Later |
 | 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | Later — an untracked scaffold directory exists from concurrent automation, not yet a scoped package |
 | 12 | `ragleap-intelligence` | "AI Employee Twin" vision — persistent per-employee AI assistant | **Vision only** — not scoped, not committed |
-| 13 | `ragleap-physical` | **Evolution:** Embodied AI — MQTT/ROS/PLC bridge, sensors → actions | Evolution — After 1-12 |
+| 13 | `ragleap` | Meta-package — everything bundled | Later — packaging/bundling strategy not yet decided |
+| 14 | `ragleap-physical` | **Evolution:** Embodied AI — MQTT/ROS/PLC bridge, sensors → actions | Evolution — After 1-13 |
 
 For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 
