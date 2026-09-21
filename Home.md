@@ -45,7 +45,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 |---|---|---|---|
 | 1 | `ragleap-rag` | Core retrieval | **Live — v0.12.6** |
 | 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.9.0** |
-| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.4.0** |
+| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.5.0** |
 | 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | Next |
 | 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on existing channel code | Next |
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, HITL approval gates | After |
@@ -95,6 +95,6 @@ reference and quickstarts.
 ---
 
 *Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.9.0 /
-`ragleap-rag` v0.12.6 / `ragleap-vectorstores` v0.4.0. If anything here
+`ragleap-rag` v0.12.6 / `ragleap-vectorstores` v0.5.0. If anything here
 looks stale, the PyPI version pages and `packages.ragleap.com` are the
 live source of truth.*
