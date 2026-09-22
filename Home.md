@@ -17,7 +17,7 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 |---|---|---|---|---|
 | [`ragleap-rag`](https://pypi.org/project/ragleap-rag/) | Core retrieval — 6 vector backends, guardrails, query rewriting, structured output, cost tracking | **v0.12.6** | 252 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, cross-chunk relation extraction, ontology cross-validation, lineage tracing, audit logging, concurrent-write safety, schema migrations | **v0.9.0** | 108 (92 passed without live credentials, 16 skipped) | [packages.ragleap.com](https://packages.ragleap.com) |
-| [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma, LanceDB (embedded/local), Redis (RediSearch/Redis Stack), Upstash Vector (managed serverless), and OpenSearch (k-NN) | **v0.5.0** | 41 passing (+14 live-only Upstash tests, +16 live-only OpenSearch tests) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma, LanceDB (embedded/local), Redis (RediSearch/Redis Stack), Upstash Vector (managed serverless), and OpenSearch (k-NN) | **v0.5.1** | 48 passing (+14 live-only Upstash tests, +16 live-only OpenSearch tests) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests + Helm chart with NetworkPolicies, Ingress+TLS, multi-env values, and Backup/DR, live-tested on a real cluster | **v0.3.0** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-app-chart`](https://pypi.org/project/ragleap-app-chart/) | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, deployable via a `services:` list and range loops, with multi-env values and a live-tested worked example | **v0.2.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-observability`](https://pypi.org/project/ragleap-observability/) | Prometheus + postgres_exporter for `ragleap-ops`, live-verified end-to-end against a real cluster (pg_up 1, real non-zero metrics). Grafana/Loki/AlertManager not yet built. | **v0.1.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
@@ -45,7 +45,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 |---|---|---|---|
 | 1 | `ragleap-rag` | Core retrieval | **Live — v0.12.6** |
 | 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.9.0** |
-| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.5.0** |
+| 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.5.1** |
 | 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | Next |
 | 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on existing channel code | Next |
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, HITL approval gates | After |
@@ -95,6 +95,6 @@ reference and quickstarts.
 ---
 
 *Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.9.0 /
-`ragleap-rag` v0.12.6 / `ragleap-vectorstores` v0.5.0. If anything here
+`ragleap-rag` v0.12.6 / `ragleap-vectorstores` v0.5.1. If anything here
 looks stale, the PyPI version pages and `packages.ragleap.com` are the
 live source of truth.*
