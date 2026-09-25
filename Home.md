@@ -27,9 +27,9 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 
 | Package | Purpose | Maven Central version | Tests | Docs |
 |---|---|---|---|---|
-| [`ragleap-rag` (Java)](https://central.sonatype.com/artifact/io.github.antonyrag/ragleap-rag) | Java port of ragleap-rag's core pipeline — connection pooling, embeddings (7 providers), pgvector/FAISS/Qdrant vector storage, retrieval, generation (streaming, structured output, vision), conversation memory, query rewriting | **v0.7.0** | 243 (238 passing consistently; 5 tests depend on live local Ollama and occasionally flake under VPS resource contention, not code defects) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-rag` (Java)](https://central.sonatype.com/artifact/io.github.antonyrag/ragleap-rag) | Java port of ragleap-rag's core pipeline — connection pooling, embeddings (7 providers), pgvector/FAISS/Qdrant/Weaviate vector storage, retrieval, generation (streaming, structured output, vision), conversation memory, query rewriting | **v0.8.0** | 255 (250 passing consistently; 5 tests depend on live local Ollama and occasionally flake under VPS resource contention, not code defects) | [packages.ragleap.com](https://packages.ragleap.com) |
 
-Independently versioned from the Python `ragleap-rag` package above, not kept in lockstep — not yet at feature parity (3 of 6 vector backends ported, no ingestion pipeline yet). See `java/ragleap-rag/pom.xml`'s description in the main repo for exact current scope.
+Independently versioned from the Python `ragleap-rag` package above, not kept in lockstep — not yet at feature parity (4 of 6 vector backends ported, no ingestion pipeline yet). See `java/ragleap-rag/pom.xml`'s description in the main repo for exact current scope.
 
 ---
 
