@@ -15,7 +15,7 @@ If you're looking for the **commercial multi-tenant SaaS platform**
 
 | Package | Purpose | PyPI version | Tests | Docs |
 |---|---|---|---|---|
-| [`ragleap-rag`](https://pypi.org/project/ragleap-rag/) | Core retrieval — 6 vector backends, guardrails, query rewriting, structured output, cost tracking | **v0.12.6** | 252 passing | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-rag`](https://pypi.org/project/ragleap-rag/) | Core retrieval — 6 vector backends, guardrails, query rewriting, structured output, cost tracking, metadata-aware ingest() | **v0.12.8** | 255 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-graph`](https://pypi.org/project/ragleap-graph/) | Neo4j knowledge-graph retrieval — entity/relation extraction, cross-chunk relation extraction, ontology cross-validation, lineage tracing, audit logging, concurrent-write safety, schema migrations | **v0.9.0** | 108 (92 passed without live credentials, 16 skipped) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma, LanceDB (embedded/local), Redis (RediSearch/Redis Stack), Upstash Vector (managed serverless), and OpenSearch (k-NN) | **v0.5.1** | 48 passing (+14 live-only Upstash tests, +16 live-only OpenSearch tests) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-tools`](https://pypi.org/project/ragleap-tools/) | Standalone, dependency-light tools for LLM tool-calling — 12 stateless tools (calculator, datetime, unit conversion, JSON/CSV parsing, text utilities), sandboxed file ops (symlink-escape protected), search_documents (hybrid vector+keyword search, optional per-document filename= scoping), optional ragleap-rag-backed ingestion (now with metadata threading) | **v0.1.1** | 69 passing | [packages.ragleap.com](https://packages.ragleap.com) |
@@ -45,7 +45,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 
 | # | Package | Purpose | Status |
 |---|---|---|---|
-| 1 | `ragleap-rag` | Core retrieval | **Live — v0.12.6** |
+| 1 | `ragleap-rag` | Core retrieval | **Live — v0.12.8** |
 | 2 | `ragleap-graph` | Neo4j knowledge-graph retrieval | **Live — v0.9.0** |
 | 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.5.1** |
 | 4 | `ragleap-tools` | Stateless tools + sandboxed file ops + document search for LLM tool-calling (search/code-exec/HTTP-fetch/connectors deliberately deferred) | **Live — v0.1.1** |
@@ -97,6 +97,6 @@ reference and quickstarts.
 ---
 
 *Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.9.0 /
-`ragleap-rag` v0.12.6 / `ragleap-vectorstores` v0.5.1 / `ragleap-tools` v0.1.1. If anything here
+`ragleap-rag` v0.12.8 / `ragleap-vectorstores` v0.5.1 / `ragleap-tools` v0.1.1. If anything here
 looks stale, the PyPI version pages and `packages.ragleap.com` are the
 live source of truth.*
