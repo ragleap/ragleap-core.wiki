@@ -5,9 +5,7 @@ pip-installable layer of the RagLeap ecosystem: focused, independently
 versioned Python libraries published to PyPI, plus the standalone
 self-hostable app they're built alongside.
 
-If you're looking for the **commercial multi-tenant SaaS platform**
-(`ragleap.com`), that's a separate, private repo — this wiki and
-`packages.ragleap.com` cover the open-source packages only.
+This wiki and `packages.ragleap.com` cover the open-source project. RagLeap is currently open source only; a managed cloud version is planned.
 
 ---
 
@@ -66,17 +64,14 @@ For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 
 ---
 
-## The three layers
+## The two layers
 
 | Layer | What | Where |
 |---|---|---|
-| 1. Commercial platform | Multi-tenant SaaS, AI Employees, billing, managed hosting | `ragleap.com`, private `ragleap-backend` repo |
-| 2. Standalone open-source app | Full "RagLeap Core" app — FastAPI web layer, WhatsApp/Telegram/Discord/Voice channels, Neo4j knowledge graph, `docker compose up` deployable | This repo — `core/`, `channels/`, `db/` |
-| 3. Focused pip-installable libraries | `ragleap-rag`, `ragleap-graph`, `ragleap-vectorstores`, `ragleap-tools` (live today), 8 more planned | This repo — `packages/` |
+| 1. Standalone open-source app | Full "RagLeap Core" app — FastAPI web layer, WhatsApp/Telegram/Discord/Voice channels, Neo4j knowledge graph, `docker compose up` deployable | This repo — `core/`, `channels/`, `db/` |
+| 2. Focused pip-installable libraries | `ragleap-rag`, `ragleap-graph`, `ragleap-vectorstores`, `ragleap-tools`, `ragleap-ops`, `ragleap-app-chart`, `ragleap-observability` (live today), more planned | This repo — `packages/` |
 
-`docs.ragleap.com` covers Layer 1 only. If you're here for the pip
-packages, you're in the right place — see `packages.ragleap.com` for API
-reference and quickstarts.
+`docs.ragleap.com` covers the standalone app (Layer 1): how to install, configure and use it. If you're here for the pip packages, see `packages.ragleap.com` for API reference and quickstarts.
 
 ---
 
