@@ -1,14 +1,13 @@
 # RagLeap Roadmap
 
 This page summarizes the current status of the RagLeap ecosystem across
-its three layers: the commercial platform, the standalone open-source
-app, and the focused pip-installable packages. All version numbers here
+its two layers: the standalone open-source app and the focused pip-installable packages. All version numbers here
 are live-verified against real PyPI releases and real code - not
 projected or aspirational. If anything here looks out of date, check
 [Home.md](Home.md) and the package's own CHANGELOG.md, which are the
 real sources of truth.
 
-## Layer 3 — pip-installable packages (current focus)
+## Layer 2 — pip-installable packages (current focus)
 
 | # | Package | Purpose | Status |
 |---|---|---|---|
@@ -16,7 +15,7 @@ real sources of truth.
 | 2 | `ragleap-graph` | Neo4j knowledge-graph-augmented retrieval | Complete v0.9.0 - 108 tests (92 passed without live credentials, 16 skipped). LLM entity/relation extraction, hybrid vector+graph retrieval, per-document idempotency, lineage lookup (find_lineage), per-user data isolation (user_id=), Postgres-backed audit logging (audit=), concurrent-write safety via composite_key uniqueness constraints + automatic retry-with-backoff on Neo4j transient deadlocks (closes #183), cross-chunk relation extraction (cross_chunk_relations=, #154, best with a capable provider - small local models can produce incorrect relations rather than none), and ontology cross-validation between relation types and entity types (relation_ontology=, #152). Eval framework (graph-RAG vs vector-RAG accuracy, #153) remains open - needs domain-expert-authored labeled test cases. |
 | 3 | `ragleap-vectorstores` | Pluggable vector backends beyond what ships in ragleap-rag core | Complete v0.5.1 - 78 tests (48 always-run + 14 live-only Upstash + 16 live-only OpenSearch), live-verified. CORRECTION: v0.5.0 shipped OpenSearchBackend using datetime.UTC, which only exists on Python 3.11+, so insert_document() raised AttributeError on Python 3.10 despite this package declaring support for 3.10 - reproduced with the published v0.5.0 wheel and fixed in v0.5.1 (datetime.timezone.utc, works on every supported version); the deprecated datetime.utcnow() was also removed from the four older backends in the same release, with the identical timestamp format preserved; the 16 OpenSearch tests were run locally against OpenSearch 3.8.0 only and skip in CI. Five backends: ChromaBackend (chromadb's embedded PersistentClient), LanceDBBackend (embedded via a directory path, real upsert semantics via merge_insert()), RedisBackend (RediSearch/Redis Stack HNSW index - requires a real running server), UpstashBackend (managed serverless REST API - no local mode at all, index must pre-exist via the Upstash console), and OpenSearchBackend (OpenSearch k-NN with the lucene engine - requires a real running instance; the document registry is a second OpenSearch index). Live-verified OpenSearch gotchas: the nmslib engine is rejected on OpenSearch 3.0+, and the cosinesimil score is (1 + cosine) / 2. Known honest limitations: supports_sparse() reports False for all five; RedisBackend's metadata filtering only supports document_id (RediSearch requires predeclared schema fields) while UpstashBackend and OpenSearchBackend support arbitrary multi-key filters; OpenSearchBackend has no bulk-insert path yet; the four older backends still call the deprecated datetime.utcnow(). More backends remain planned (MongoDB Atlas, Vespa, Turbopuffer, and others under consideration). |
 | 4 | `ragleap-tools` | Built-in tools: search, code exec, calculators, file ops | NEXT |
-| 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on the existing WhatsApp/Telegram/Discord/Voice channel code in Layer 2 | NEXT |
+| 5 | `ragleap-integrations` | MCP-native connectors + curated native integrations, building on the existing WhatsApp/Telegram/Discord/Voice channel code in Layer 1 | NEXT |
 | 6 | `ragleap-agents` | Role-based crews, tool-calling, human-in-the-loop approval gates | AFTER |
 | 7 | `ragleap-flows` | Low-code orchestration + HITL checkpoints, bootstrapped from the existing n8n integration | AFTER |
 | 8 | `ragleap-observability` | Tracing, hallucination detection, and a full LLM-as-judge evaluation framework (Ragas/DeepEval-caliber) | DECISION NEEDED - this is new engineering, not extraction; nothing like the eval-framework half exists internally today. |
@@ -48,7 +47,7 @@ the summary row above. Only real item remaining:
    domain-expert-authored labeled test cases, not something to invent
    generically.
 
-Plus non-code items: Gemini key rotation (still open), the Layer 2/3
+Plus non-code items: Gemini key rotation (still open), the Layer 1/2
 voice-package relationship decision, and /simple/ endpoint data
 verification. See the repo's open issues for the full tracked list.
 
@@ -74,10 +73,10 @@ packages/) are open to external contributors. If you'd like to help:
 - See Home.md for the full package/version table and links to each
   package's own CHANGELOG.
 
-## Layer 1 — commercial platform
+## Layer 1 — standalone open-source app
 
-Multi-tenant SaaS, AI Employees, billing, managed hosting. Private repo
-(ragleap-backend), not part of this open-source roadmap. See
-docs.ragleap.com for platform documentation - that site is scoped to
-Layer 1 only and has no content about the pip-installable packages
-above.
+The full RagLeap Core app (`core/`, `channels/`, `db/`, deployable with `docker compose up`). Install and usage docs live at docs.ragleap.com.
+
+## Cloud version
+
+A managed cloud version of RagLeap is planned. For now, RagLeap is open source only.
