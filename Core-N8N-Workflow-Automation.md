@@ -42,10 +42,6 @@ It never raises — a broken or slow webhook can't break the main chat reply. Ea
 
 Tested end-to-end against a real, non-mocked webhook endpoint — including confirming the negative case (a workflow with `channels: ["api_test"]` correctly does *not* fire when called with `channel="whatsapp"`) before confirming the positive case fires correctly across all three wired channels.
 
-## What's still hosted-only
-
-Multi-tenant per-workspace workflow routing, and Voice channel coverage.
-
 ## Open good-first-issue
 
 [#143](https://github.com/antonyrag/ragleap-core/issues/143) — wire n8n triggers into the Voice channel. The three wired text channels are a clear reference implementation for the pattern needed.

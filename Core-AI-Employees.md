@@ -45,10 +45,6 @@ A model's recency bias in long prompts means an instruction stated once near the
 | `PATCH /profile` | Update owner-filled fields |
 | `POST /profile/learn` | Manually trigger a profile rebuild from current activity |
 
-## What's still hosted-only
-
-Multi-tenant per-workspace seeding, and integration with Manager AI (not yet open — see [ROADMAP.md](https://github.com/antonyrag/ragleap-core/blob/main/ROADMAP.md)).
-
 ## Open good-first-issues
 
 - [#134](https://github.com/antonyrag/ragleap-core/issues/134) — test coverage for `/chat` with-role and without-role cases
