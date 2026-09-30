@@ -77,6 +77,7 @@ For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 
 ## Contributing
 
+- Everyone who has contributed, including people who reported and discussed issues, has a public, verifiable record at https://ragleap.com/contributors/
 - Every claim in code, docs, and marketing is either live-verified against
   real infrastructure or explicitly labeled unverified. No projected or
   estimated numbers presented as measured.
