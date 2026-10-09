@@ -18,6 +18,7 @@ This wiki and `packages.ragleap.com` cover the open-source project. RagLeap is c
 | [`ragleap-vectorstores`](https://pypi.org/project/ragleap-vectorstores/) | Pluggable vector backends beyond `ragleap-rag` core's 6 — Chroma, LanceDB (embedded/local), Redis (RediSearch/Redis Stack), Upstash Vector (managed serverless), and OpenSearch (k-NN) | **v0.5.1** | 48 passing (+14 live-only Upstash tests, +16 live-only OpenSearch tests) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-tools`](https://pypi.org/project/ragleap-tools/) | Standalone, dependency-light tools for LLM tool-calling — 12 stateless tools, sandboxed file ops (symlink-escape protected), search_documents (hybrid vector+keyword search, optional per-document filename= scoping), search_web (pluggable BYOK providers - Tavily, Serper), search_github_repositories (optional token), describe_image (pluggable BYOK vision providers - Gemini, Anthropic), optional ragleap-rag-backed ingestion | **v0.4.0** | 133 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-integrations`](https://pypi.org/project/ragleap-integrations/) | MCP client over Streamable HTTP returning `ragleap-tools` Tool objects - owner-configured servers and an exact tool allowlist, modern (2026-07-28) and legacy (2025-06-18) protocol paths, stdlib-only bounded HTTPS transport (public-address check, pinned IP, verified TLS, wall-clock deadline). Live-checked against one public server (legacy path); the modern path is not yet live-verified | **v0.1.0** | 201 passing | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-agents`](https://pypi.org/project/ragleap-agents/) | Single-agent act-observe loop over `ragleap-tools` Tool objects: schema-checked actions, untrusted tool results, a taint rule that forces approval for outbound tools after untrusted content, pause/resume through a pluggable store. Verified with a scripted model only; not verified with any real model | **v0.1.0** | 41 passing | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests + Helm chart with NetworkPolicies, Ingress+TLS, multi-env values, and Backup/DR, zero-permission ServiceAccounts and read-only root filesystems (not neo4j), live-tested on a real cluster | **v0.4.1** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-app-chart`](https://pypi.org/project/ragleap-app-chart/) | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, deployable via a `services:` list and range loops, with multi-env values and a live-tested worked example | **v0.3.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-terraform`](https://pypi.org/project/ragleap-terraform/) | Terraform module that creates a local kind cluster and installs the RagLeap Helm charts; tested on a real cluster, no cloud modules yet | **v0.1.0** | 1 passing (+ live apply/destroy on a real cluster) | [packages.ragleap.com](https://packages.ragleap.com) |
@@ -72,7 +73,7 @@ For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 | Layer | What | Where |
 |---|---|---|
 | 1. Standalone open-source app | Full "RagLeap Core" app — FastAPI web layer, WhatsApp/Telegram/Discord/Voice channels, Neo4j knowledge graph, `docker compose up` deployable | This repo — `core/`, `channels/`, `db/` |
-| 2. Focused pip-installable libraries | `ragleap-rag`, `ragleap-graph`, `ragleap-vectorstores`, `ragleap-tools`, `ragleap-ops`, `ragleap-app-chart`, `ragleap-observability`, `ragleap-terraform`, `ragleap-integrations` (live today), more planned | This repo — `packages/` |
+| 2. Focused pip-installable libraries | `ragleap-rag`, `ragleap-graph`, `ragleap-vectorstores`, `ragleap-tools`, `ragleap-ops`, `ragleap-app-chart`, `ragleap-observability`, `ragleap-terraform`, `ragleap-integrations`, `ragleap-agents` (live today), more planned | This repo — `packages/` |
 
 `docs.ragleap.com` covers the standalone app (Layer 1): how to install, configure and use it. If you're here for the pip packages, see `packages.ragleap.com` for API reference and quickstarts.
 
@@ -96,6 +97,6 @@ For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 ---
 
 *Last synced with `Roadmap.md` and PyPI as of `ragleap-graph` v0.9.0 /
-`ragleap-rag` v0.13.0 / `ragleap-vectorstores` v0.5.1 / `ragleap-tools` v0.4.0 / `ragleap-integrations` v0.1.0. If anything here
+`ragleap-rag` v0.13.0 / `ragleap-vectorstores` v0.5.1 / `ragleap-tools` v0.4.0 / `ragleap-integrations` v0.1.0 / `ragleap-agents` v0.1.0. If anything here
 looks stale, the PyPI version pages and `packages.ragleap.com` are the
 live source of truth.*
