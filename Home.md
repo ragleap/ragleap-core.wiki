@@ -50,7 +50,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | 3 | `ragleap-vectorstores` | Pluggable vector backends beyond `ragleap-rag` core's 6 | **Live — v0.5.1** |
 | 4 | `ragleap-tools` | Stateless tools + sandboxed file ops + document search + web search + image description for LLM tool-calling (code-exec/HTTP-fetch/connectors deliberately deferred) | **Live — v0.4.0** |
 | 5 | `ragleap-integrations` | MCP client over Streamable HTTP that returns `ragleap-tools` Tool objects (curated native connectors and channel integrations are not built yet) | **Live — v0.1.0** |
-| 6 | `ragleap-agents` | Role-based crews, tool-calling, HITL approval gates | After |
+| 6 | `ragleap-agents` | Single-agent act-observe loop over `ragleap-tools` Tool objects: schema-checked actions, untrusted tool results, taint rule with approval gates, pause/resume (multi-agent crews planned) | **Live — v0.1.0** |
 | 7 | `ragleap-flows` | Low-code orchestration + HITL, bootstrapped from existing n8n integration | After |
 | 8 | `ragleap-observability` | Tracing, hallucination detection, LLM-as-judge eval framework | Decision needed — no internal precedent yet |
 | ⚠️ | **Naming note** | The PyPI name `ragleap-observability` is already taken by a separate, shipped package (infra monitoring — Prometheus/Grafana/Loki/AlertManager for `ragleap-ops`, see the live-packages table above). This roadmap item (LLM tracing/eval framework) will need a different package name when built. | — |
