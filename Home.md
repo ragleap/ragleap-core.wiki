@@ -22,6 +22,7 @@ This wiki and `packages.ragleap.com` cover the open-source project. RagLeap is c
 | [`ragleap-ops`](https://pypi.org/project/ragleap-ops/) | Kubernetes deployment manifests + Helm chart with NetworkPolicies, Ingress+TLS, multi-env values, and Backup/DR, zero-permission ServiceAccounts and read-only root filesystems (not neo4j), live-tested on a real cluster | **v0.5.0** | 1 passing (+ live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-app-chart`](https://pypi.org/project/ragleap-app-chart/) | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, deployable via a `services:` list and range loops, with multi-env values and a live-tested worked example | **v0.3.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-terraform`](https://pypi.org/project/ragleap-terraform/) | Terraform module that creates a local kind cluster and installs the RagLeap Helm charts; tested on a real cluster, no cloud modules yet | **v0.1.0** | 1 passing (+ live apply/destroy on a real cluster) | [packages.ragleap.com](https://packages.ragleap.com) |
+| [`ragleap-ansible`](https://pypi.org/project/ragleap-ansible/) | Ansible roles that prepare and harden a fresh Ubuntu server: deploy user, sudo, unattended upgrades, opt-in SSH hardening and an opt-in firewall; tested in a container only, does not install k3s, Helm or the charts yet | **v0.1.0** | 1 passing (+ container idempotence test) | [packages.ragleap.com](https://packages.ragleap.com) |
 | [`ragleap-observability`](https://pypi.org/project/ragleap-observability/) | Prometheus, Grafana, Loki + Promtail for `ragleap-ops`, live-verified end-to-end against a real cluster (pg_up 1, real non-zero metrics; 21+ real log streams with correct namespace/pod/container labels). AlertManager wired to Prometheus with a first real alert rule (optional Slack/email receivers, off by default; delivery verified against a Slack-compatible stand-in, real Slack/email send not yet confirmed); per-workload zero-permission ServiceAccounts, pods-only Promtail role, configurable Grafana admin password; optional Grafana Alloy log shipper (off by default, verified on one kind node); SLO/SLI dashboards not yet built. | **v0.7.0** | 0 unit tests (helm lint + live kind-cluster deploy) | [packages.ragleap.com](https://packages.ragleap.com) |
 
 
@@ -59,6 +60,7 @@ landing first · **Ongoing** = grows continuously alongside every phase ·
 | 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | **Live — v0.5.0** (K8s manifests, Helm chart, NetworkPolicies, Ingress+TLS, multi-env, Backup/DR — all live-tested) |
 | -- | `ragleap-app-chart` | Generic, reusable Helm chart for arbitrary services -- not RagLeap-specific, not part of the numbered 1-14 sequence above | **Live -- v0.3.0** |
 | -- | `ragleap-terraform` | Terraform modules (local kind cluster + RagLeap charts) -- not part of the numbered sequence | **Live -- v0.1.0** |
+| -- | `ragleap-ansible` | Ansible roles that prepare and harden a fresh Ubuntu server (user, sudo, updates, opt-in SSH hardening and firewall) -- not part of the numbered sequence | **Live -- v0.1.0** |
 | 10 | `ragleap-studio` | Visual low-code builder UI | Later |
 | 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | Later — an untracked scaffold directory exists from concurrent automation, not yet a scoped package |
 | 12 | `ragleap-intelligence` | "AI Employee Twin" vision — persistent per-employee AI assistant | **Vision only** — not scoped, not committed |
@@ -74,7 +76,7 @@ For the full narrative behind each phase, see [Roadmap](./Roadmap.md).
 | Layer | What | Where |
 |---|---|---|
 | 1. Standalone open-source app | Full "RagLeap Core" app — FastAPI web layer, WhatsApp/Telegram/Discord/Voice channels, Neo4j knowledge graph, `docker compose up` deployable | This repo — `core/`, `channels/`, `db/` |
-| 2. Focused pip-installable libraries | `ragleap-rag`, `ragleap-graph`, `ragleap-vectorstores`, `ragleap-tools`, `ragleap-ops`, `ragleap-app-chart`, `ragleap-observability`, `ragleap-terraform`, `ragleap-integrations`, `ragleap-agents` (live today), more planned | This repo — `packages/` |
+| 2. Focused pip-installable libraries | `ragleap-rag`, `ragleap-graph`, `ragleap-vectorstores`, `ragleap-tools`, `ragleap-ops`, `ragleap-app-chart`, `ragleap-observability`, `ragleap-terraform`, `ragleap-integrations`, `ragleap-agents`, `ragleap-ansible` (live today), more planned | This repo — `packages/` |
 
 `docs.ragleap.com` covers the standalone app (Layer 1): how to install, configure and use it. If you're here for the pip packages, see `packages.ragleap.com` for API reference and quickstarts.
 
