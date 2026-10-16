@@ -4,11 +4,11 @@
 
 - **No agentic AI / tool-calling.** This is a RAG engine — text in,
   grounded answer out. No agent reasoning loop, no tool-calling. That's
-  planned as `ragleap-agents`, not built yet.
+  now a separate package, `ragleap-agents` (a single-agent loop, live).
 - **No multi-step orchestration.** No graph-based workflow engine (a
   LangGraph equivalent). Planned as `ragleap-flows`.
 - **No human-in-the-loop approval gates.** A real enterprise requirement,
-  planned as part of `ragleap-agents`/`ragleap-flows`.
+  provided by `ragleap-agents` for tool calls; multi-step flows are planned as `ragleap-flows`.
 
 These are deliberate scope boundaries, not oversights — see
 [Roadmap](Roadmap) for why the project stays focused rather than trying
