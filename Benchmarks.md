@@ -3,7 +3,7 @@
 All numbers below come from a real, timed run against real infrastructure
 — never projected or estimated. Full methodology, raw results, and the
 runnable script live in
-[`packages/ragleap-rag/benchmark/`](https://github.com/antonyrag/ragleap-core/tree/main/packages/ragleap-rag/benchmark).
+[`packages/ragleap-rag/benchmark/`](https://github.com/ragleap/ragleap-core/tree/main/packages/ragleap-rag/benchmark).
 
 - **Run date (UTC):** 2026-08-03
 - **ragleap-rag version:** 0.11.1
@@ -63,5 +63,5 @@ python3 render_benchmarks_md.py
 ```
 
 Real numbers only get published here after a real run — see
-[Phase 6 of ROADMAP.md](https://github.com/antonyrag/ragleap-core/blob/main/ROADMAP.md)
+[Phase 6 of ROADMAP.md](https://github.com/ragleap/ragleap-core/blob/main/ROADMAP.md)
 for the standard this follows.

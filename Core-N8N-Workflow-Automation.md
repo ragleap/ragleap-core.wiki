@@ -2,7 +2,7 @@
 
 > **Scope note:** this page documents `ragleap-core`'s engine (`core/`, `channels/`), not the `ragleap-rag`/`ragleap-graph` pip packages covered by the rest of this wiki. See [Home](Home) for the packages wiki index.
 
-Configure a webhook, pick which channels should trigger it, and it fires automatically after the AI replies — no code required per automation. Single-tenant, open since [#141](https://github.com/antonyrag/ragleap-core/pull/141).
+Configure a webhook, pick which channels should trigger it, and it fires automatically after the AI replies — no code required per automation. Single-tenant, open since [#141](https://github.com/ragleap/ragleap-core/pull/141).
 
 ## How it works
 
@@ -26,7 +26,7 @@ It never raises — a broken or slow webhook can't break the main chat reply. Ea
 | WhatsApp | ✅ Wired |
 | Telegram | ✅ Wired |
 | Discord | ✅ Wired |
-| Voice | ❌ Not yet — different protocol shape (WebSocket, not send-then-return). See [#143](https://github.com/antonyrag/ragleap-core/issues/143) |
+| Voice | ❌ Not yet — different protocol shape (WebSocket, not send-then-return). See [#143](https://github.com/ragleap/ragleap-core/issues/143) |
 
 ## API routes
 
@@ -44,4 +44,4 @@ Tested end-to-end against a real, non-mocked webhook endpoint — including conf
 
 ## Open good-first-issue
 
-[#143](https://github.com/antonyrag/ragleap-core/issues/143) — wire n8n triggers into the Voice channel. The three wired text channels are a clear reference implementation for the pattern needed.
+[#143](https://github.com/ragleap/ragleap-core/issues/143) — wire n8n triggers into the Voice channel. The three wired text channels are a clear reference implementation for the pattern needed.

@@ -21,7 +21,7 @@ One of these backends (`PineconeBackend`) was previously claimed as
 claim turned out to be **false**; it had never actually been built. That
 mistake is exactly why every backend here gets an explicit, checked status
 rather than an assumed one. See the
-[CHANGELOG's v0.10.1 entry](https://github.com/antonyrag/ragleap-core/blob/main/packages/ragleap-rag/CHANGELOG.md)
+[CHANGELOG's v0.10.1 entry](https://github.com/ragleap/ragleap-core/blob/main/packages/ragleap-rag/CHANGELOG.md)
 for the full story.
 
 ## Switching backends
@@ -45,7 +45,7 @@ where vectors are stored.
 
 Live-verifying Pinecone, Weaviate, Qdrant, and Milvus against real
 accounts is tracked as Phase 6 items #6 in
-[ROADMAP.md](https://github.com/antonyrag/ragleap-core/blob/main/ROADMAP.md) —
+[ROADMAP.md](https://github.com/ragleap/ragleap-core/blob/main/ROADMAP.md) —
 blocked purely on access to real accounts for these services, not on
 remaining engineering work. If you have an account and are willing to
 help verify, please open an issue.

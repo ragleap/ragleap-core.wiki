@@ -96,4 +96,4 @@ in this same Celery pattern, since only the `RagLeap` construction inside
 `get_rag()` changes. Nothing about Celery integration is pgvector-specific.
 
 Full runnable version:
-[`examples/05_celery_background_tasks.py`](https://github.com/antonyrag/ragleap-core/blob/main/packages/ragleap-rag/examples/05_celery_background_tasks.py
+[`examples/05_celery_background_tasks.py`](https://github.com/ragleap/ragleap-core/blob/main/packages/ragleap-rag/examples/05_celery_background_tasks.py

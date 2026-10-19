@@ -2,7 +2,7 @@
 
 Moving from LangChain or LlamaIndex? The full guide with 5 real, runnable
 side-by-side comparisons lives at
-[`MIGRATION.md`](https://github.com/antonyrag/ragleap-core/blob/main/MIGRATION.md)
+[`MIGRATION.md`](https://github.com/ragleap/ragleap-core/blob/main/MIGRATION.md)
 in the repo root. This page is a short teaser.
 
 ## What's covered in the full guide
@@ -47,4 +47,4 @@ The comparisons in the full guide reflect patterns that have been broadly
 stable, but verify against your own installed versions before relying on
 them for a real migration.
 
-Read the full guide: [MIGRATION.md](https://github.com/antonyrag/ragleap-core/blob/main/MIGRATION.md)
+Read the full guide: [MIGRATION.md](https://github.com/ragleap/ragleap-core/blob/main/MIGRATION.md)

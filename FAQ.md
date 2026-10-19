@@ -54,5 +54,5 @@ next version publish, not broken.
 
 ## Where do I report a security issue?
 
-See [SECURITY.md](https://github.com/antonyrag/ragleap-core/blob/main/SECURITY.md) —
+See [SECURITY.md](https://github.com/ragleap/ragleap-core/blob/main/SECURITY.md) —
 please don't open a public GitHub issue for vulnerabilities.

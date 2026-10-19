@@ -7,7 +7,7 @@ the practical mechanics; project values are in
 ## Dev setup
 
 ```bash
-git clone https://github.com/antonyrag/ragleap-core.git
+git clone https://github.com/ragleap/ragleap-core.git
 cd ragleap-core/packages/ragleap-rag
 python3 -m venv venv && source venv/bin/activate
 pip install -e ".[test,gemini,faiss,structured]"
@@ -54,7 +54,7 @@ claim here can be trusted at face value — help keep it that way.
 ## Questions or ideas before writing code?
 
 Open an issue on
-[antonyrag/ragleap-core](https://github.com/antonyrag/ragleap-core/issues)
+[ragleap/ragleap-core](https://github.com/ragleap/ragleap-core/issues)
 describing what you're thinking — especially for anything touching scope
 (agentic features, new packages), since this project deliberately stays
 narrow. See [Roadmap](Roadmap)'s "Considered and Rejected" section for

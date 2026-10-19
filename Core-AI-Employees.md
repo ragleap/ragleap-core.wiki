@@ -2,7 +2,7 @@
 
 > **Scope note:** this page documents `ragleap-core`'s engine (`core/`, `channels/`), not the `ragleap-rag`/`ragleap-graph` pip packages covered by the rest of this wiki. See [Home](Home) for the packages wiki index.
 
-Nine role-based AI agents (manager, secretary, CEO, sales, support, HR, finance, marketing, operations), each with its own personality and its own persistent, learned memory — single-tenant, BYOK, open in this repo since [#130](https://github.com/antonyrag/ragleap-core/pull/130)/[#133](https://github.com/antonyrag/ragleap-core/pull/133).
+Nine role-based AI agents (manager, secretary, CEO, sales, support, HR, finance, marketing, operations), each with its own personality and its own persistent, learned memory — single-tenant, BYOK, open in this repo since [#130](https://github.com/ragleap/ragleap-core/pull/130)/[#133](https://github.com/ragleap/ragleap-core/pull/133).
 
 ## What it actually is
 
@@ -20,7 +20,7 @@ When `role` is set, `core/chat.py`'s `_build_system_prompt()` layers the role's 
 
 ## Real gotcha found during development
 
-A model's recency bias in long prompts means an instruction stated once near the top is often ignored in favor of instructions near the actual question. The fix (`core/chat.py`'s `_augment_query_with_reminder()`) appends a short reminder directly onto the query text sent to generation — separate from the query used for embedding/retrieval. Full debugging writeup: [Discussion #137](https://github.com/antonyrag/ragleap-core/discussions/137).
+A model's recency bias in long prompts means an instruction stated once near the top is often ignored in favor of instructions near the actual question. The fix (`core/chat.py`'s `_augment_query_with_reminder()`) appends a short reminder directly onto the query text sent to generation — separate from the query used for embedding/retrieval. Full debugging writeup: [Discussion #137](https://github.com/ragleap/ragleap-core/discussions/137).
 
 ## Module layout
 
@@ -47,5 +47,5 @@ A model's recency bias in long prompts means an instruction stated once near the
 
 ## Open good-first-issues
 
-- [#134](https://github.com/antonyrag/ragleap-core/issues/134) — test coverage for `/chat` with-role and without-role cases
-- [#135](https://github.com/antonyrag/ragleap-core/issues/135) — example scripts
+- [#134](https://github.com/ragleap/ragleap-core/issues/134) — test coverage for `/chat` with-role and without-role cases
+- [#135](https://github.com/ragleap/ragleap-core/issues/135) — example scripts

@@ -37,7 +37,7 @@ print(answer["sources"])
 
 `model=` is always required for both `primary` and `embedder` — there are
 no hardcoded model defaults (see the
-[breaking change in v0.9.0](https://github.com/antonyrag/ragleap-core/blob/main/packages/ragleap-rag/CHANGELOG.md)
+[breaking change in v0.9.0](https://github.com/ragleap/ragleap-core/blob/main/packages/ragleap-rag/CHANGELOG.md)
 and why: no provider's default model stays safe to hardcode forever).
 
 ## Ingesting other content types
@@ -72,4 +72,4 @@ and local).
 
 - [Architecture](Architecture) — how the pipeline fits together
 - [Vector Backends](Vector-Backends) — pick the right storage backend
-- Full API reference: [README.md](https://github.com/antonyrag/ragleap-core/blob/main/packages/ragleap-rag/README.md)
+- Full API reference: [README.md](https://github.com/ragleap/ragleap-core/blob/main/packages/ragleap-rag/README.md)
