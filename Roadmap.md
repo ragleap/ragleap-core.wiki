@@ -22,8 +22,9 @@ real sources of truth.
 | ⚠️ | **Naming note** | The PyPI name `ragleap-observability` is already taken by a separate, shipped package -- infra monitoring (Prometheus/Grafana/Loki/AlertManager) for `ragleap-ops`, live at https://pypi.org/project/ragleap-observability/. This roadmap item (LLM tracing/eval framework) will need a different package name when built. | -- |
 | 9 | `ragleap-ops` | Docker/K8s templates, Helm charts, CI/CD, IaC | ONGOING - grows alongside every phase above, not a single release. |
 | 10 | `ragleap-studio` | Visual low-code builder UI | LATER |
-| 11 | `ragleap-memory` | Shared long-term memory layer across agents/employees | LATER - an untracked packages/ragleap-memory/ directory already exists from concurrent automation; not yet a scoped, owned package. |
+| 11 | `ragleap-memory` | Durable, tenant-scoped long-term memory library | Live - v0.1.0 (2026-10-24) - 89 tests, CI on 3.10/3.11/3.12; 27 of 27 mutations killed; erase() removes the text from the database file (byte-level test). Not verified: Windows, several processes writing one file, retrieval quality (no benchmark), multilingual precision. Depends on ragleap-security. CORRECTION 2026-10-24: this row previously said an untracked scaffold directory existed; that prototype was never committed and was replaced by the released package. |
 | 12 | `ragleap-intelligence` | Early-stage vision, not yet scoped - see note below | VISION / EARLY DISCUSSION ONLY |
+| 15 | `ragleap-security` | Small, auditable security primitives for the other libraries | Live - v0.1.0 (2026-10-23) - 101 tests, CI on 3.10/3.11/3.12; 30 of 30 mutations killed; hash-chained audit log is tamper-evident, not tamper-proof (tail truncation and a full rewrite are not detected without an external anchor). Not verified: Windows, network file systems. No independent security review. |
 
 **A note on `ragleap-intelligence`:** this entry exists to hold a place
 for the "AI Employee Twin" concept discussed in project chat - one
