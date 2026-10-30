@@ -40,6 +40,14 @@ Independently versioned from the Python `ragleap-rag` package above, not kept in
 
 ---
 
+### JavaScript / TypeScript
+
+| Package | Purpose | npm version | Tests | Docs |
+|---|---|---|---|---|
+| [`@ragleap/rag`](https://www.npmjs.com/package/@ragleap/rag) | TypeScript building blocks for RAG: document ingestion, text chunking, embeddings, answer generation, vector search on PostgreSQL/pgvector, conversation memory, structured output validation, caching, sanitization and observability hooks (Node.js 22 or later) | **v0.2.0** (0.1.0 is also on npm) | 158 (run by the maintainer on the server; not run in CI yet) | [source and README](https://github.com/ragleap/ragleap-core/tree/main/js/ragleap-rag) |
+
+Early release: published by hand without npm provenance, and parity with the Python and Java `ragleap-rag` is not verified (missing features and behavioral differences have not been audited). Versions are independent of the Python and Java packages. `@ragleap/graph` and `@ragleap/vectorstores` are not on npm yet.
+
 ## Full ecosystem roadmap (12 packages)
 
 Status definitions: **Live** = published to PyPI today · **Next** = actively
